@@ -100,7 +100,30 @@
           </div>
         </div>
         <div class="project-tags"><span class="tag">R</span><span class="tag">ggplot2</span><span class="tag">caret</span><span class="tag">KNN</span><span class="tag">Naive Bayes</span></div>
-        <div class="actions"><a class="button" href="https://github.com/javontestarling-msds/CaseStudy1DDS/tree/main" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a><a class="text-link" href="frito-lay-attrition.R" download>R script ↓</a><a class="text-link" href="frito-lay-attrition.pptx" download>Presentation ↓</a></div>
+        <div class="actions"><a class="button" href="https://github.com/javontestarling/CaseStudy1DDS" target="_blank" rel="noopener noreferrer">View on GitHub ↗</a><a class="text-link" href="frito-lay-attrition.R" download>R script ↓</a><a class="text-link" href="frito-lay-attrition.pptx" download>Presentation ↓</a><a class="text-link" href="https://www.youtube.com/watch?v=aO4Jndr4vVw" target="_blank" rel="noopener noreferrer">Watch presentation ↗</a></div>
+      </article>
+      <article class="panel project featured-project">
+        <span class="project-number">02 / TRANSPORTATION ANALYTICS · ACADEMIC TEAM PROJECT</span>
+        <h3>NYC Taxi Tipping Patterns &amp; Prediction</h3>
+        <p class="project-summary">Exploring when and where recorded taxi tips differ, and building a regression model to predict recorded tip amounts.</p>
+        <p class="note">MSDS 6306 · Fall 2026 · JaVonte Starling and Tyler Jensen</p>
+        <div class="project-columns">
+          <div>
+            <h4>The question</h4><p>How do distance, location, timing, and payment type relate to recorded tips, and can a regression model predict tip amounts with RMSE below $2.00 and MAE below $1.50?</p>
+            <h4>Data &amp; approach</h4><p>Combined NYC Yellow Taxi trip records from May–July 2019, starting with approximately 20.8 million trips and retaining about 20.4 million after cleaning invalid fares, negative distances, and unknown locations.</p>
+            <p>Used R for data preparation, visualization, ANOVA, and regression. Compared tip amounts and percentages across distance, airport, hour, and day groups. Sampled 100,000 trips for regression and split them into 80% training and 20% test sets before excluding zero-distance trips and disputed payments.</p>
+            <p>The model includes pickup and drop-off zones, pickup hour and day, fare amount, trip distance, and a card-payment indicator. Compared the original dollar-scale model with a log-transformed model and reviewed residual diagnostics.</p>
+          </div>
+          <div>
+            <h4>Key findings</h4>
+            <ul><li>Trips of 9 miles or more averaged $6.62 in recorded tips, compared with $1.20 for trips under 1 mile.</li><li>Newark Airport had the highest average recorded tip among pickup and drop-off locations in the analysis.</li><li>Thursday averaged $2.34 in recorded tips, compared with $1.97 on Saturday.</li></ul>
+            <div class="table-wrap"><table><caption>Held-out test results reported in the project presentation</caption><thead><tr><th scope="col">Model</th><th scope="col">RMSE</th><th scope="col">MAE</th></tr></thead><tbody><tr><th scope="row">Linear regression</th><td>$1.574</td><td>$0.965</td></tr><tr><th scope="row">Log-transformed regression</th><td>$1.602</td><td>$0.855</td></tr><tr><th scope="row">Project target</th><td>≤ $2.00</td><td>≤ $1.50</td></tr></tbody></table></div>
+            <p>Both models met the project targets. We selected the original regression model because its lower RMSE better aligned with our priority of reducing larger prediction errors.</p>
+            <p class="note">Cash tips are not recorded in this dataset, so these findings describe recorded tips rather than all passenger tipping. Residual diagnostics indicated unequal variance and heavy tails; ride independence was assumed. The dashboard was developed as part of the team project.</p>
+          </div>
+        </div>
+        <div class="project-tags"><span class="tag">R</span><span class="tag">dplyr</span><span class="tag">ggplot2</span><span class="tag">ANOVA</span><span class="tag">Linear regression</span><span class="tag">Shiny</span></div>
+        <div class="actions"><a class="button" href="https://www.youtube.com/watch?v=TNwDu9cVghg" target="_blank" rel="noopener noreferrer">Watch presentation ↗</a><a class="text-link" href="nyc-taxi-tips.R" download>R script ↓</a><a class="text-link" href="nyc-taxi-tips.pptx" download>Slides ↓</a><a class="text-link" href="https://github.com/jensentke/SMU-DDS-NYC-Taxi-Fares" target="_blank" rel="noopener noreferrer">Project repository ↗</a><a class="text-link" href="https://01a232a6-6b55-9515-e328-328494c54f2e.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">Shiny dashboard ↗</a></div>
       </article>
     </section>
     <section id="resume" class="container section">
