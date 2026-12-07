@@ -125,6 +125,28 @@
         <div class="project-tags"><span class="tag">R</span><span class="tag">dplyr</span><span class="tag">ggplot2</span><span class="tag">ANOVA</span><span class="tag">Linear regression</span><span class="tag">Shiny</span></div>
         <div class="actions"><a class="button" href="https://www.youtube.com/watch?v=TNwDu9cVghg" target="_blank" rel="noopener noreferrer">Watch presentation ↗</a><a class="text-link" href="nyc-taxi-tips.R" download>R script ↓</a><a class="text-link" href="nyc-taxi-tips.pptx" download>Slides ↓</a><a class="text-link" href="https://github.com/jensentke/SMU-DDS-NYC-Taxi-Fares" target="_blank" rel="noopener noreferrer">Project repository ↗</a><a class="text-link" href="https://01a232a6-6b55-9515-e328-328494c54f2e.share.connect.posit.cloud/" target="_blank" rel="noopener noreferrer">Shiny dashboard ↗</a></div>
       </article>
+      <article id="ames-housing" class="panel project featured-project">
+        <span class="project-number">03 / REAL ESTATE ANALYTICS · ACADEMIC TEAM PROJECT</span>
+        <h3>Ames Housing: Statistical Inference &amp; Price Prediction</h3>
+        <p class="project-summary">Understanding how living area relates to sale price across neighborhoods, then building interpretable regression models to predict prices across Ames, Iowa.</p>
+        <p class="note">MSDS 6371 · December 2026 · JaVonte Starling and Shengyi Wang</p>
+        <div class="project-columns">
+          <div>
+            <h4>Living area &amp; neighborhood</h4><p>Compared common-line, parallel-line, and neighborhood-specific slope models for BrkSide, Edwards, and North Ames. Used log sale price and a neighborhood interaction to estimate percentage changes per additional 100 square feet.</p>
+            <div class="table-wrap"><table><caption>Estimated change in geometric mean sale price per additional 100 sq. ft.</caption><thead><tr><th scope="col">Neighborhood</th><th scope="col">Change</th><th scope="col">95% CI</th></tr></thead><tbody><tr><th scope="row">BrkSide</th><td>7.66%</td><td>6.30%–9.04%</td></tr><tr><th scope="row">Edwards</th><td>5.53%</td><td>4.42%–6.66%</td></tr><tr><th scope="row">NAmes</th><td>3.29%</td><td>2.67%–3.92%</td></tr></tbody></table></div>
+            <p>The interaction supported different relationships by neighborhood. The final neighborhood sample contained 381 homes after excluding two unusually large, influential partial sales.</p>
+            <h4>Preparation &amp; modeling</h4><p>Distinguished absent features from unknown values, applied training-derived imputation, pooled rare categories, and aligned model matrices. Compared forward, backward, stepwise, and custom regression models on log sale price using 1,458 retained training homes.</p>
+          </div>
+          <div>
+            <h4>Prediction results</h4><p>The custom model extended the backward-selected model with overall quality, log living area, and their interaction. All 1,459 test homes received positive sale price predictions.</p>
+            <div class="table-wrap"><table><caption>Final model results reported in the paper</caption><thead><tr><th scope="col">Model</th><th scope="col">Adjusted R²</th><th scope="col">Kaggle score</th></tr></thead><tbody><tr><th scope="row">Forward</th><td>0.9410</td><td>0.14769</td></tr><tr><th scope="row">Backward</th><td>0.9416</td><td>0.15052</td></tr><tr><th scope="row">Stepwise</th><td>0.9409</td><td>0.14913</td></tr><tr><th scope="row">Custom</th><td>0.9425</td><td>0.14634</td></tr></tbody></table></div>
+            <p>Selected the custom model for its lowest public Kaggle score. Stepwise had the lowest internal PRESS, highlighting the importance of comparing multiple evaluation measures. The team’s Shiny application communicates the analyses interactively.</p>
+            <p class="note">Lower Kaggle scores indicate lower error on log sale prices, not dollar error. Unequal variance and residual tail departures remained. Neighborhood effects describe associations; PRESS evaluates a fixed model, and the public leaderboard was also used for model selection.</p>
+          </div>
+        </div>
+        <div class="project-tags"><span class="tag">R</span><span class="tag">Multiple regression</span><span class="tag">Statistical inference</span><span class="tag">AIC selection</span><span class="tag">Diagnostics</span><span class="tag">Shiny</span></div>
+        <div class="actions"><a class="button" href="ames-housing-project.pdf" download>Download paper (PDF) ↓</a><a class="text-link" href="ames-housing-project.pdf" target="_blank" rel="noopener noreferrer">Read paper ↗</a><a class="text-link" href="https://github.com/javontestarling/6371-AMES-Housing-Project/tree/main" target="_blank" rel="noopener noreferrer">Project repository ↗</a><a class="text-link" href="https://wangsy.shinyapps.io/DS6371_Project/" target="_blank" rel="noopener noreferrer">Shiny application ↗</a></div>
+      </article>
     </section>
     <section id="resume" class="container section">
       <div class="panel resume"><div><p class="eyebrow">06 / RÉSUMÉ</p><h2>The experience behind the analysis.</h2><p>Explore my background in healthcare data, analytics, and operational improvement. Updated December 3, 2026.</p></div>
